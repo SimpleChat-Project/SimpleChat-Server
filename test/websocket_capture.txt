@@ -1,0 +1,13 @@
+127.0.0.1:32830: GET https://127.0.0.1:8080/
+    Host: 127.0.0.1:8080
+    Upgrade: websocket
+    Connection: Upgrade
+    Sec-WebSocket-Key: BhQfRxxgBdBCO+1GTRquJw==
+    Sec-WebSocket-Version: 13
+    User-Agent: Boost.Beast/357 SimpleChat-Client
+ << 101 Switching Protocols 0b
+    Upgrade: websocket
+    Connection: Upgrade
+    Sec-WebSocket-Accept: wKJFvdSPC+onrySVwHe9ovOZYnU=
+    Server: Boost.Beast/357 websocket-server-async
+Error in WebSocket connection to 127.0.0.1:8080: WebSocket Error: INVALID_FRAME_PAYLOAD_DATA (reason: 'utf-8' codec can't decode byte 0x84 in position 0: invalid start byte)

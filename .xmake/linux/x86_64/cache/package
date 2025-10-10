@@ -1,0 +1,233 @@
+{
+    flex = {
+        __enabled = true,
+        envs = {
+            PATH = {
+                "/home/perdixky/.xmake/packages/f/flex/2.6.4/35d998e3cedd40088a82aecdec6c2994/bin",
+                "/home/perdixky/.xmake/packages/m/m4/1.4.19/8b7c7260096844c1a8b1c8d773e64b3d/bin"
+            }
+        },
+        __requirestr = "flex",
+        __requireconfs = {
+            system = false
+        },
+        license = "BSD-2-Clause",
+        sysincludedirs = "/home/perdixky/.xmake/packages/f/flex/2.6.4/35d998e3cedd40088a82aecdec6c2994/include",
+        version = "2.6.4",
+        static = true,
+        installdir = "/home/perdixky/.xmake/packages/f/flex/2.6.4/35d998e3cedd40088a82aecdec6c2994"
+    },
+    boost = {
+        links = {
+            "boost_wserialization",
+            "boost_serialization",
+            "boost_filesystem",
+            "boost_thread",
+            "boost_date_time",
+            "boost_context",
+            "boost_container",
+            "boost_chrono",
+            "boost_atomic"
+        },
+        installdir = "/home/perdixky/.xmake/packages/b/boost/1.88.0/b08f41885da54649bae52f7cd8855176",
+        __requirestr = "boost",
+        __requireconfs = {
+            configs = {
+                system = true,
+                serialization = true,
+                thread = true,
+                context = true,
+                asio = true
+            }
+        },
+        linkdirs = "/home/perdixky/.xmake/packages/b/boost/1.88.0/b08f41885da54649bae52f7cd8855176/lib",
+        libfiles = {
+            "/home/perdixky/.xmake/packages/b/boost/1.88.0/b08f41885da54649bae52f7cd8855176/lib/libboost_wserialization.a",
+            "/home/perdixky/.xmake/packages/b/boost/1.88.0/b08f41885da54649bae52f7cd8855176/lib/libboost_serialization.a",
+            "/home/perdixky/.xmake/packages/b/boost/1.88.0/b08f41885da54649bae52f7cd8855176/lib/libboost_filesystem.a",
+            "/home/perdixky/.xmake/packages/b/boost/1.88.0/b08f41885da54649bae52f7cd8855176/lib/libboost_thread.a",
+            "/home/perdixky/.xmake/packages/b/boost/1.88.0/b08f41885da54649bae52f7cd8855176/lib/libboost_date_time.a",
+            "/home/perdixky/.xmake/packages/b/boost/1.88.0/b08f41885da54649bae52f7cd8855176/lib/libboost_context.a",
+            "/home/perdixky/.xmake/packages/b/boost/1.88.0/b08f41885da54649bae52f7cd8855176/lib/libboost_container.a",
+            "/home/perdixky/.xmake/packages/b/boost/1.88.0/b08f41885da54649bae52f7cd8855176/lib/libboost_chrono.a",
+            "/home/perdixky/.xmake/packages/b/boost/1.88.0/b08f41885da54649bae52f7cd8855176/lib/libboost_atomic.a"
+        },
+        license = "BSL-1.0",
+        syslinks = {
+            "pthread",
+            "dl"
+        },
+        static = true,
+        sysincludedirs = "/home/perdixky/.xmake/packages/b/boost/1.88.0/b08f41885da54649bae52f7cd8855176/include",
+        envs = {
+            PATH = {
+                "/home/perdixky/.xmake/packages/n/ninja/v1.13.1/e7cc4735aeb048e6870171a23c4ee800/bin",
+                "/home/perdixky/.xmake/packages/c/cmake/4.0.3/b686e3b7911246e2bfa1b52ae27762fe/bin"
+            }
+        },
+        version = "1.88.0",
+        __enabled = true
+    },
+    sodium = {
+        links = "sodium",
+        __enabled = true,
+        __requirestr = "sodium"
+    },
+    ["stdexec-git"] = {
+        links = {
+            "system_context",
+            "boost_filesystem",
+            "boost_atomic"
+        },
+        installdir = "/home/perdixky/.xmake/packages/s/stdexec-git/latest/8267202fcabd4a2ab55d08e81b060a8e",
+        __requirestr = "stdexec-git",
+        linkdirs = {
+            "/home/perdixky/.xmake/packages/s/stdexec-git/latest/8267202fcabd4a2ab55d08e81b060a8e/lib",
+            "/home/perdixky/.xmake/packages/b/boost/1.88.0/575e5861696c430fbff08b1577c44d7c/lib"
+        },
+        libfiles = {
+            "/home/perdixky/.xmake/packages/s/stdexec-git/latest/8267202fcabd4a2ab55d08e81b060a8e/lib/libsystem_context.a",
+            "/home/perdixky/.xmake/packages/b/boost/1.88.0/575e5861696c430fbff08b1577c44d7c/lib/libboost_filesystem.a",
+            "/home/perdixky/.xmake/packages/b/boost/1.88.0/575e5861696c430fbff08b1577c44d7c/lib/libboost_atomic.a"
+        },
+        sysincludedirs = {
+            "/home/perdixky/.xmake/packages/s/stdexec-git/latest/8267202fcabd4a2ab55d08e81b060a8e/include",
+            "/home/perdixky/.xmake/packages/b/boost/1.88.0/575e5861696c430fbff08b1577c44d7c/include"
+        },
+        license = "Apache-2.0",
+        version = "latest",
+        __enabled = true,
+        syslinks = {
+            "pthread",
+            "dl"
+        },
+        static = true,
+        envs = {
+            PATH = {
+                "/home/perdixky/.xmake/packages/n/ninja/v1.13.1/e7cc4735aeb048e6870171a23c4ee800/bin",
+                "/home/perdixky/.xmake/packages/c/cmake/4.0.3/b686e3b7911246e2bfa1b52ae27762fe/bin"
+            }
+        }
+    },
+    ["sqlgen-git"] = {
+        links = {
+            "sqlgen",
+            "reflectcpp",
+            "yyjson",
+            "sqlite3"
+        },
+        installdir = "/home/perdixky/.xmake/packages/s/sqlgen-git/latest/37d065c13f5b4102b6e5adfd33ae15cc",
+        __requirestr = "sqlgen-git",
+        __requireconfs = {
+            configs = {
+                mysql = false,
+                sqlite = true,
+                postgres = false
+            }
+        },
+        linkdirs = {
+            "/home/perdixky/.xmake/packages/s/sqlgen-git/latest/37d065c13f5b4102b6e5adfd33ae15cc/lib",
+            "/home/perdixky/.xmake/packages/r/reflect-cpp/v0.20.0/cf2922486e8d45f4a864973366d021af/lib"
+        },
+        libfiles = {
+            "/home/perdixky/.xmake/packages/s/sqlgen-git/latest/37d065c13f5b4102b6e5adfd33ae15cc/lib/libsqlgen.a",
+            "/home/perdixky/.xmake/packages/r/reflect-cpp/v0.20.0/cf2922486e8d45f4a864973366d021af/lib/libreflectcpp.a",
+            "/usr/lib/libyyjson.so",
+            "/usr/lib/libsqlite3.so"
+        },
+        sysincludedirs = {
+            "/home/perdixky/.xmake/packages/s/sqlgen-git/latest/37d065c13f5b4102b6e5adfd33ae15cc/include",
+            "/home/perdixky/.xmake/packages/r/reflect-cpp/v0.20.0/cf2922486e8d45f4a864973366d021af/include",
+            "/home/perdixky/.xmake/packages/c/ctre/v3.9.0/7f35b3d6d8ab4933b64409ba67b4dcff/include"
+        },
+        license = "MIT",
+        version = "latest",
+        envs = {
+            PATH = {
+                "/home/perdixky/.xmake/packages/n/ninja/v1.13.1/e7cc4735aeb048e6870171a23c4ee800/bin",
+                "/home/perdixky/.xmake/packages/c/cmake/4.0.3/b686e3b7911246e2bfa1b52ae27762fe/bin"
+            }
+        },
+        static = true,
+        __enabled = true
+    },
+    spdlog = {
+        __enabled = true,
+        sysincludedirs = "/home/perdixky/.xmake/packages/s/spdlog/v1.15.3/281ab689e3ca4a04813dc400d53c7ac7/include",
+        __requirestr = "spdlog",
+        installdir = "/home/perdixky/.xmake/packages/s/spdlog/v1.15.3/281ab689e3ca4a04813dc400d53c7ac7",
+        license = "MIT",
+        version = "v1.15.3",
+        syslinks = "pthread"
+    },
+    sqlite3 = {
+        links = "sqlite3",
+        shared = true,
+        __requirestr = "sqlite3",
+        libfiles = "/usr/lib/libsqlite3.so",
+        version = "3.50.4",
+        __enabled = true
+    },
+    ["reflect-cpp"] = {
+        links = {
+            "reflectcpp",
+            "yyjson",
+            "msgpack-c"
+        },
+        installdir = "/home/perdixky/.xmake/packages/r/reflect-cpp/v0.20.0/8057171b778242e59a9a1990f98fd68e",
+        __requirestr = "reflect-cpp",
+        __requireconfs = {
+            configs = {
+                msgpack = true
+            }
+        },
+        linkdirs = "/home/perdixky/.xmake/packages/r/reflect-cpp/v0.20.0/8057171b778242e59a9a1990f98fd68e/lib",
+        libfiles = {
+            "/home/perdixky/.xmake/packages/r/reflect-cpp/v0.20.0/8057171b778242e59a9a1990f98fd68e/lib/libreflectcpp.a",
+            "/usr/lib/libyyjson.so",
+            "/usr/lib/libmsgpack-c.so"
+        },
+        sysincludedirs = {
+            "/home/perdixky/.xmake/packages/r/reflect-cpp/v0.20.0/8057171b778242e59a9a1990f98fd68e/include",
+            "/home/perdixky/.xmake/packages/c/ctre/v3.9.0/7f35b3d6d8ab4933b64409ba67b4dcff/include"
+        },
+        license = "MIT",
+        version = "v0.20.0",
+        envs = {
+            PATH = {
+                "/home/perdixky/.xmake/packages/n/ninja/v1.13.1/e7cc4735aeb048e6870171a23c4ee800/bin",
+                "/home/perdixky/.xmake/packages/c/cmake/4.0.3/b686e3b7911246e2bfa1b52ae27762fe/bin"
+            }
+        },
+        static = true,
+        __enabled = true
+    },
+    openssl3 = {
+        links = {
+            "ssl",
+            "crypto"
+        },
+        shared = true,
+        __requirestr = "openssl3",
+        libfiles = {
+            "/usr/lib/libssl.so",
+            "/usr/lib/libcrypto.so"
+        },
+        version = "3.5.3",
+        __enabled = true
+    },
+    gtl = {
+        __enabled = true,
+        sysincludedirs = "/home/perdixky/.xmake/packages/g/gtl/latest/8267202fcabd4a2ab55d08e81b060a8e/include",
+        __requirestr = "gtl",
+        installdir = "/home/perdixky/.xmake/packages/g/gtl/latest/8267202fcabd4a2ab55d08e81b060a8e",
+        license = "Apache-2.0",
+        version = "latest",
+        envs = {
+            PATH = {
+                "/home/perdixky/.xmake/packages/n/ninja/v1.13.1/e7cc4735aeb048e6870171a23c4ee800/bin",
+                "/home/perdixky/.xmake/packages/c/cmake/4.0.3/b686e3b7911246e2bfa1b52ae27762fe/bin"
+            }
+        }
+    }
+}

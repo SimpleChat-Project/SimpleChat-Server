@@ -1,0 +1,28 @@
+3944:9:websocket;190:13:timestamp_end;17:1758118045.108831^12:close_reason;70:'utf-8' codec can't decode byte 0x84 in position 0: invalid start byte;10:close_code;4:1007#16:closed_by_client;4:true!8:messages;0:]}8:response;370:6:reason;19:Switching Protocols,11:status_code;3:101#13:timestamp_end;17:1758118041.489517^15:timestamp_start;18:1758118041.4891148^8:trailers;0:~7:content;0:,7:headers;169:22:7:Upgrade,9:websocket,]24:10:Connection,7:Upgrade,]56:20:Sec-WebSocket-Accept,28:wKJFvdSPC+onrySVwHe9ovOZYnU=,]51:6:Server,38:Boost.Beast/357 websocket-server-async,]]12:http_version;8:HTTP/1.1,}7:request;464:4:path;1:/,9:authority;0:,6:scheme;5:https,6:method;3:GET,4:port;4:8080#4:host;9:127.0.0.1;13:timestamp_end;17:1758118041.487898^15:timestamp_start;18:1758118041.4872737^8:trailers;0:~7:content;0:,7:headers;225:25:4:Host,14:127.0.0.1:8080,]22:7:Upgrade,9:websocket,]24:10:Connection,7:Upgrade,]49:17:Sec-WebSocket-Key,24:BhQfRxxgBdBCO+1GTRquJw==,]30:21:Sec-WebSocket-Version,2:13,]51:10:User-Agent,33:Boost.Beast/357 SimpleChat-Client,]]12:http_version;8:HTTP/1.1,}6:backup;0:~17:timestamp_created;18:1758118041.4873672^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;2142:3:via;0:~19:timestamp_tcp_setup;18:1758118041.4775527^7:address;19:9:127.0.0.1;4:8080#]19:timestamp_tls_setup;18:1758118041.4847486^13:timestamp_end;0:~15:timestamp_start;18:1758118041.4772475^3:sni;9:127.0.0.1;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;0:]4:alpn;0:,16:certificate_list;1633:1627:-----BEGIN CERTIFICATE-----
+MIIEgzCCAmugAwIBAgIUKilylmHlKsGiZ3CUNoCoV7UoBgMwDQYJKoZIhvcNAQEL
+BQAwWjELMAkGA1UEBhMCQVUxEzARBgNVBAgMClNvbWUtU3RhdGUxITAfBgNVBAoM
+GEludGVybmV0IFdpZGdpdHMgUHR5IEx0ZDETMBEGA1UEAwwKU2ltcGxlQ2hhdDAe
+Fw0yNTA5MTYxMjAxMTJaFw0yNjA5MTYxMjAxMTJaMFkxCzAJBgNVBAYTAkFVMRMw
+EQYDVQQIDApTb21lLVN0YXRlMSEwHwYDVQQKDBhJbnRlcm5ldCBXaWRnaXRzIFB0
+eSBMdGQxEjAQBgNVBAMMCWxvY2FsaG9zdDCCASIwDQYJKoZIhvcNAQEBBQADggEP
+ADCCAQoCggEBAK+xwF8a62d3Zh89hl00X65JeqBwTy3H7Kj8CnhJdk8bvFzIl48D
+3WSxZknyZMjxNd9ZTn/k5Xt7igjCeH4gXzvrI0CX1n66+tWsGOLbeToNL+NatGHx
+BEueIAfpxbZsvkChCsiNYZD1Gif1IM/Txii5sUrzVesyVbrIQVD2iFid0faKkO99
+6oF7xGYULKXJ/3YIUa+6ov9AODd9QuTbafr9OKyw2G+3eqfudwlA/GmpaE6MnJ+y
+FXpYeia/XeVQbcE1/1pj2V2p6vTWvDiBqV0LkE5N1UdqOST1FW6U2os4V7PK8YBt
+0B886Don0ZO6/RfgOSf2lpI8PZDRE2/6AccCAwEAAaNCMEAwHQYDVR0OBBYEFFVN
+T3fr62yeve6GJaCQKj76mOquMB8GA1UdIwQYMBaAFJpCOIRlD7VZPjv9Zny69nwV
+QymSMA0GCSqGSIb3DQEBCwUAA4ICAQBNOdyCYorQWo7vUpUSd/m6aQjLoMl9uKCt
+lEgwSR1tIemnF50v2y+cYVrsJCSy8Ll2NGSCw4V243ERPMb0rl/wTB7tUQ+IySCK
+qRVoVO1iLEXJeS4l7LvDC8kSGaV9VZ0luM9HKvOepVGsecYVcHifqCPvwwyWT5cm
+8v+G5GVPj84WNP7s2pshB5WBhpdCuKeMvX9gc+TYXjF/t5SSER1qDZ0bnqLJkpZx
+HH4cibl+/u7NQiuRzBKP+yUSe57kxrgsQdSyP8TiQyTOV6/1cbPRo3GlDN17SRi1
+qsAG5f04qAfDF9+uFF3wiE8AM1ev/VF3q2CG3w59AzoVt5X+5WHnXiU8yLMqECzg
+i6uRNI/gvnE580CJnv+gFsAy8IuJcdDrdSxO0PlkXyZXvUOtqpGk0heItQ0Okabg
+onefmfrncS5SJPxAiLqI5lXWxYMzZ4YJoDZWjOHgGsPSK6sjV4lWNkp44AclAM1j
+yaq/1wRr1Mhz1Pcs8gcTLtfiOZYisHyFPm6TH+/BMEr2q6d3qh4MHRtkdpwqhhEG
+LmRQZT4zStdE5o5glnnwL2sVXeM43tvH9JJpgQ/mNq4qgx5S9NWpJ+9B0M/TTFVy
+fb60WipiSLci/roHnLdCuMLLIjdtCXJC3eBcu3z4dfeZmXHnTc5CfjZfgBbpc53b
+lnMLgFBqTw==
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:58e914fa-16d0-4b63-bbb4-dfbde78bb502;8:sockname;20:9:127.0.0.1;5:37704#]8:peername;19:9:127.0.0.1;4:8080#]}11:client_conn;472:10:proxy_mode;30:reverse:https://127.0.0.1:8080;8:mitmcert;0:~19:timestamp_tls_setup;18:1758118041.4870079^13:timestamp_end;0:~15:timestamp_start;18:1758118041.4768524^3:sni;0:~11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;0:]4:alpn;0:,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:59b80348-a12f-4e70-afb0-0fa4e261c61b;8:sockname;19:9:127.0.0.1;4:8888#]8:peername;20:9:127.0.0.1;5:32830#]}5:error;0:~2:id;36:103c1e64-a076-42e9-a5de-4b9afd0f8d5f;4:type;4:http;7:version;2:21#}

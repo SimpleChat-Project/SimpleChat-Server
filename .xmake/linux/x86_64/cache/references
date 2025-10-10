@@ -1,0 +1,14 @@
+{
+    packages = {
+        "/home/perdixky/.xmake/packages/b/boost/1.88.0/b08f41885da54649bae52f7cd8855176",
+        "/home/perdixky/.xmake/packages/s/spdlog/v1.15.3/281ab689e3ca4a04813dc400d53c7ac7",
+        "/home/perdixky/.xmake/packages/b/boost/1.88.0/575e5861696c430fbff08b1577c44d7c",
+        "/home/perdixky/.xmake/packages/s/stdexec-git/latest/8267202fcabd4a2ab55d08e81b060a8e",
+        "/home/perdixky/.xmake/packages/c/ctre/v3.9.0/7f35b3d6d8ab4933b64409ba67b4dcff",
+        "/home/perdixky/.xmake/packages/r/reflect-cpp/v0.20.0/8057171b778242e59a9a1990f98fd68e",
+        "/home/perdixky/.xmake/packages/r/reflect-cpp/v0.20.0/cf2922486e8d45f4a864973366d021af",
+        "/home/perdixky/.xmake/packages/s/sqlgen-git/latest/37d065c13f5b4102b6e5adfd33ae15cc",
+        "/home/perdixky/.xmake/packages/f/flex/2.6.4/35d998e3cedd40088a82aecdec6c2994",
+        "/home/perdixky/.xmake/packages/g/gtl/latest/8267202fcabd4a2ab55d08e81b060a8e"
+    }
+}
